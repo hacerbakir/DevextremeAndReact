@@ -20,9 +20,9 @@
     "typescript": "5.9.2"
   },
   "dependencies": {
-    "devextreme": "^24.2.0",
-    "devextreme-react": "^24.2.0",
-    "clsx": "^2.1.1"
+    "clsx": "^2.1.1",
+    "devextreme": "^24.2.15",
+    "devextreme-react": "^24.2.15"
   },
   "peerDependencies": {
     "react": "^19.0.0",

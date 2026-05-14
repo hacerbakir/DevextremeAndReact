@@ -233,10 +233,10 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       devextreme:
-        specifier: ^24.2.0
+        specifier: ^24.2.15
         version: 24.2.15
       devextreme-react:
-        specifier: ^24.2.0
+        specifier: ^24.2.15
         version: 24.2.15(devextreme@24.2.15)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       react:
         specifier: ^19.0.0
